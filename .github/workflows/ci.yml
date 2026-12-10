@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-verify:
+    name: Vet, Test, 83K Scale & Golden Gate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.25"
+
+      - name: Run go vet
+        run: go vet ./...
+
+      - name: Run unit & race tests
+        run: go test -v -race -short ./...
+
+      - name: Run 83,000-row national scale test
+        run: go test -v ./pkg/alamat -run TestScale83K
+
+      - name: Build CLI binaries
+        run: |
+          go build -o bin/lokabaku ./cmd/lokabaku
+          go build -o bin/lokabaku-etl ./cmd/lokabaku-etl
+
+      - name: Run Golden Address Quality Gate
+        run: |
+          ./bin/lokabaku-etl verify \
+            --data pkg/alamat/data/wilayah_mvp.json \
+            --golden testdata/golden_addresses.json

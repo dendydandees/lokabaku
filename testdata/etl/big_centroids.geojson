@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "KDEPUM": "35.09.20.1001",
+        "NAMOBJ": "Kaliwates"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [113.6600, -8.1900],
+            [113.6762, -8.1900],
+            [113.6762, -8.1712],
+            [113.6600, -8.1712],
+            [113.6600, -8.1900]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "KDEPUM": "35.09.20",
+        "NAMOBJ": "Kecamatan Kaliwates"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [113.6650, -8.1850]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode_dagri": "31.74.07.1003",
+        "NAMOBJ": "Senayan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8075, -6.2253]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode_dagri": "31.71.06.1001",
+        "NAMOBJ": "Menteng"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8358, -6.1951]
+      }
+    }
+  ]
+}

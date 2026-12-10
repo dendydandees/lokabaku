@@ -1,0 +1,91 @@
+[
+  {
+    "name": "Jember Kaliwates comma-less RT/RW",
+    "input": "Jl. Gajah Mada Gg. 2 No 14B RT01/02 Kaliwates Jember",
+    "expected_kemendagri": "35.09.20.1001",
+    "expected_bps": "3509190006",
+    "expected_postal": "68131",
+    "expected_level": "subdistrict",
+    "min_confidence": 0.90
+  },
+  {
+    "name": "Jaksel Senayan typo Kebyoran + landmark",
+    "input": "Jln. Sudirmn Kav 52-53 Senayan Kebyoran Baru Jaksel (dekat MRT Istora)",
+    "expected_kemendagri": "31.74.07.1003",
+    "expected_bps": "3171060008",
+    "expected_postal": "12190",
+    "expected_level": "subdistrict",
+    "min_confidence": 0.85
+  },
+  {
+    "name": "Malang Perumahan Blok RT/RW + postal",
+    "input": "Perum Griya Shanta Blok H-12 RT 04 RW 07 Mojolangu Lowokwaru Malang 65142",
+    "expected_kemendagri": "35.73.05.1004",
+    "expected_bps": "3573050004",
+    "expected_postal": "65142",
+    "expected_level": "subdistrict",
+    "min_confidence": 0.90
+  },
+  {
+    "name": "Apartment Kalibata City Pancoran Jaksel",
+    "input": "Apt. Kalibata City Tower Damar Lt. 12 Unit 12AB Pancoran Jaksel",
+    "expected_kemendagri": "31.74.08.1001",
+    "expected_bps": "3171080001",
+    "expected_postal": "12740",
+    "expected_level": "subdistrict",
+    "min_confidence": 0.85
+  },
+  {
+    "name": "Yogyakarta colloquial Jogja Malioboro",
+    "input": "Jl Malioboro no. 10 Suryatmajan Danurejan Jogja",
+    "expected_kemendagri": "34.71.04.1001",
+    "expected_bps": "3471110001",
+    "expected_postal": "55213",
+    "expected_level": "subdistrict",
+    "min_confidence": 0.85
+  },
+  {
+    "name": "Surabaya Sby Roman slash house number",
+    "input": "Jl. Darmo Permai Selatan III/18 Pradahkalikendal Dukuhpakis Sby 60226",
+    "expected_kemendagri": "35.78.21.1003",
+    "expected_bps": "3578130003",
+    "expected_postal": "60226",
+    "expected_level": "subdistrict",
+    "min_confidence": 0.85
+  },
+  {
+    "name": "Tangsel BSD City Cluster",
+    "input": "Komp. BSD City Cluster The Zora Blok C2 No. 5 Serpong Tangsel",
+    "expected_kemendagri": "36.74.01.1004",
+    "expected_bps": "3674020006",
+    "expected_postal": "15321",
+    "expected_level": "subdistrict",
+    "min_confidence": 0.85
+  },
+  {
+    "name": "Bali Canggu Kuta Utara with explicit patokan",
+    "input": "Jl. Raya Canggu No. 88 Kuta Utara Badung Bali, patokan depan Alfamart",
+    "expected_kemendagri": "51.03.06.2002",
+    "expected_bps": "5103030002",
+    "expected_postal": "80351",
+    "expected_level": "subdistrict",
+    "min_confidence": 0.85
+  },
+  {
+    "name": "Surabaya regency-level rollup (no subdistrict hallucination)",
+    "input": "Jl. Ahmad Yani No. 15 Surabaya",
+    "expected_kemendagri": "35.78",
+    "expected_bps": "3578",
+    "expected_level": "regency",
+    "min_confidence": 0.50
+  },
+  {
+    "name": "Jember typo Kalwates + Jbr abbreviation",
+    "input": "Jl Hayam Wuruk No 7 Kalwates Jbr",
+    "expected_kemendagri": "35.09.20.1001",
+    "expected_bps": "3509190006",
+    "expected_postal": "68131",
+    "expected_level": "subdistrict",
+    "min_confidence": 0.80
+  }
+]

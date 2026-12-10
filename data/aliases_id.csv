@@ -1,0 +1,78 @@
+# Curated Indonesian E-Commerce & Logistics Alias Overlay
+# Keyed by Kemendagri code (supports province 2-digit, regency 5-char, district 8-char, or subdistrict 13-char).
+# Aliases are pipe-separated and inherited cleanly during ETL merge.
+kemendagri_code,aliases
+31,dki|jakarta
+31.71,jakpus|jakarta pusat
+31.72,jakut|jakarta utara
+31.73,jakbar|jakarta barat
+31.74,jaksel|jakarta selatan
+31.75,jaktim|jakarta timur
+31.71.01.1001,monas
+31.71.07.1003,benhil
+31.71.07.1005,thamrin
+31.72.01.1005,pik|pantai indah kapuk
+31.74.02.1003,mega kuningan
+31.74.02.1005,semanggi
+31.74.03.1004,kemang
+31.74.07.1001,blok m
+31.74.07.1003,scbd
+31.74.08.1001,kalibata city
+32,jabar
+32.71,bgr
+32.73,bdg
+32.75,bks
+32.76,dpk
+32.16.19.2004,lippo cikarang|cikarang
+32.73.09.1001,gedung sate
+32.73.22.1003,buah batu
+32.76.06.1006,margonda
+33,jateng
+33.72,solo|surakarta
+33.74,smg
+34,diy|jogja|yogya
+34.71,jogja|yogya
+34.71.04.1001,malioboro
+34.04.07.2001,ugm|seturan
+34.04.07.2002,gejayan
+35,jatim
+35.09,jbr|jember
+35.10,bwi
+35.15,sda
+35.73,mlg
+35.78,sby
+35.73.05.1004,suhat|soekarno hatta
+35.73.05.1008,ub|brawijaya
+35.78.07.1001,tunjungan
+35.78.21.1003,dukuh pakis|pradah kalikendal
+36.03.28.1005,gading serpong|lippo karawaci
+36.71,tgr
+36.74,tangsel
+36.74.01.1004,bsd|bsd city
+36.74.03.1005,bintaro|bintaro jaya
+51,bali
+51.71,dps
+12,sumut
+12.71,mdn
+13,sumbar
+13.71,pdg
+14.71,pku
+16,sumsel
+16.71,plg
+18.71,bdl|bandarlampung
+21,kepri
+21.71,btm
+21.71.06.1004,nagoya
+61,kalbar
+61.71,ptk
+63,kalsel
+63.71,bjm
+64,kaltim
+64.71,bpp
+64.72,smd
+71,sulut
+71.71,mdo
+73,sulsel
+73.71,mks|makasar
+52,ntb|lombok
+91.71,jyp

@@ -1,0 +1,16 @@
+# Compiled binaries
+/bin/
+
+# Generated ETL build outputs
+/dist/
+
+# Go build / test artifacts
+*.exe
+*.test
+*.out
+coverage.txt
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
